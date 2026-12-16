@@ -11,6 +11,12 @@
 
 </div>
 
+<div align="center">
+
+<img alt="Green snake eating my contributions" src="https://raw.githubusercontent.com/dinil2/dinil2/output/github-snake-green.svg" width="100%"/>
+
+</div>
+
 ## About me
 
 ```js
@@ -52,14 +58,6 @@ const dinil = {
 <img src="https://img.shields.io/badge/ChatGPT-0d1117?style=flat-square&logoColor=39ff14" alt="ChatGPT"/>
 <img src="https://img.shields.io/badge/n8n-0d1117?style=flat-square&logo=n8n&logoColor=39ff14" alt="n8n"/>
 <img src="https://img.shields.io/badge/Ollama-0d1117?style=flat-square&logo=ollama&logoColor=39ff14" alt="Ollama"/>
-
-</div>
-
-## Contribution snake
-
-<div align="center">
-
-<img alt="Green snake eating my contributions" src="https://raw.githubusercontent.com/dinil2/dinil2/output/github-snake-green.svg" width="100%"/>
 
 </div>
 
