@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<img alt="Green snake eating my contributions" src="https://raw.githubusercontent.com/dinil2/dinil2/output/github-snake-green.svg" width="100%"/>
+<img alt="Green snake eating my contributions" src="https://raw.githubusercontent.com/dinil2/dinil2/output/github-snake.svg" width="100%"/>
 
 </div>
 
@@ -89,10 +89,7 @@ const dinil = {
 <a href="https://instagram.com/devoraaisolutions"><img src="https://img.shields.io/badge/Devora%20on%20Instagram-0d1117?style=for-the-badge&logo=instagram&logoColor=39ff14" alt="Devora Instagram"/></a>
 <a href="https://github.com/dinil2"><img src="https://img.shields.io/badge/GitHub-0d1117?style=for-the-badge&logo=github&logoColor=39ff14" alt="GitHub"/></a>
 
-<!--
-ADD LINKEDIN: remove this comment line and the closing line below, then replace YOUR_LINKEDIN
-<a href="https://www.linkedin.com/in/YOUR_LINKEDIN"><img src="https://img.shields.io/badge/LinkedIn-0d1117?style=for-the-badge&logo=linkedin&logoColor=39ff14" alt="LinkedIn"/></a>
--->
+<a href="https://www.linkedin.com/in/dinil-bhashana"><img src="https://img.shields.io/badge/LinkedIn-0d1117?style=for-the-badge&logo=linkedin&logoColor=39ff14" alt="LinkedIn"/></a>
 
 <br/><br/>
 
