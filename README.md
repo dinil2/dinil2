@@ -70,8 +70,6 @@ const dinil = {
 
 <img src="https://streak-stats.demolab.com?user=dinil2&background=0d1117&ring=39ff14&fire=39ff14&currStreakLabel=39ff14&sideLabels=c9d1d9&currStreakNum=c9d1d9&sideNums=c9d1d9&dates=8b949e&stroke=1f6f2c&border=1f6f2c" alt="Streak stats"/>
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=dinil2&bg_color=0d1117&color=39ff14&line=39ff14&point=eafff0&area=true&area_color=39ff14&hide_border=true&title_color=39ff14" alt="Activity graph" width="100%"/>
-
 </div>
 
 ## Let's connect
